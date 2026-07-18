@@ -39,6 +39,7 @@ If you have anything to add, please make a pull request!
 - [Altium](https://www.altium.com/)
 - [Kicad](https://www.kicad.org/)
 - [EasyEDA](https://easyeda.com/) - Only for the simplest of designs
+- [Salitronic Gerber Analyzer](https://salitronic.com/gerber_analyzer) - Free in-browser viewer for Gerber, ODB++ and IPC-2581 with DRC, layer diff and pick-and-place. No install or sign-up.
 - [Altium Academy Youtube Channel](https://www.youtube.com/c/AltiumAcademy)
 
 ## Power Electronics
