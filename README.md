@@ -27,6 +27,10 @@ If you have anything to add, please make a pull request!
 - [QSpice](https://www.qorvo.com/design-hub/design-tools/interactive/qspice) - Hot new thing 
 - [Falstad](https://www.falstad.com/circuit/circuitjs.html) - Nice web visualisation tool
 
+### Breadboards
+
+- [Will it beep?](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/beep/) - Free virtual continuity tester. Pick two holes on an empty breadboard and reveal the metal strips underneath. No account or parts needed.
+
 ## PCB Design and Layout
 
 ### Concepts
